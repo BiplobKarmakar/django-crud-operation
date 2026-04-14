@@ -1,0 +1,29 @@
+
+
+{% extends "master.html" %}
+
+{% block content %}
+{% include "tablemaster.html"%}
+
+<h1>Student Information  Table</h1>
+
+<table>
+  <tr>
+    <th>First Name</th>
+    <th>Last Name</th>
+    <th>Department</th>
+    <th>District</th>
+    
+  </tr>
+  
+  <tr>
+    <td>{{student.firstname}}</td>
+    <td>{{student.lastname}}</td>
+    <td>{{student.dept}}</td>
+    <td>{{student.district}}</td>
+    
+  </tr>
+  
+</table>
+
+{%endblock content%}

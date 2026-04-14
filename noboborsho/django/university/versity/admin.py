@@ -1,0 +1,7 @@
+from django.contrib import admin
+from .models import StudentInfo,TeacherInfo,ManagementInfo
+
+# Register your models here.
+admin.site.register(StudentInfo)
+admin.site.register(TeacherInfo)
+admin.site.register(ManagementInfo)

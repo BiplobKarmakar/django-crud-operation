@@ -1,0 +1,29 @@
+
+
+{% extends "master.html" %}
+
+{% block content %}
+{% include "tablemaster.html"%}
+
+<h1>Single Teacher view  Table</h1>
+
+<table>
+  <tr>
+    <th> Name</th>
+    <th>Department</th>
+    <th>Age</th>
+    <th>Designation</th>
+    
+  </tr>
+  
+  <tr>
+    <td>{{teacher.name}}</td>
+    <td>{{teacher.dept}}</td>
+    <td>{{teacher.age}}</td>
+    <td>{{teacher.designation}}</td>
+    
+  </tr>
+
+</table>
+
+{%endblock content%}

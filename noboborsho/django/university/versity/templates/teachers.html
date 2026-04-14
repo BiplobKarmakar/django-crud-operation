@@ -1,0 +1,40 @@
+
+
+{% extends "master.html" %}
+
+{% block content %}
+{% include "tablemaster.html"%}
+
+<h1>Teacher Information  Table</h1>
+
+<table>
+  <tr>
+    <th> Name</th>
+    <th>Department</th>
+    <th>Age </th>
+    <th>Designation</th>
+    <th>Actions</th>
+  </tr>
+  {% for teacher in teachers%}
+  <tr>
+    <td>{{teacher.name}}</td>
+    <td>{{teacher.dept}}</td>
+    <td>{{teacher.age}}</td>
+    <td>{{teacher.designation}}</td>
+    
+
+    <td>
+        <a href="{% url 'addTeacher' %}"> add/ </a>
+        
+        <a href="{% url 'updateTeacher' teacher.id %} "> update/ </a>
+        
+        <a href="{% url 'deleteTeacher' teacher.id %} "> delete/ </a>
+        
+        <a href="{% url 'viewTeacher' teacher.id %} "> view </a>
+    </td>
+  
+  </tr>
+  {%  endfor %}
+</table>
+
+{%endblock content%}

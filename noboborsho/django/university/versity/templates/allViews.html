@@ -1,0 +1,66 @@
+
+
+{% extends "master.html" %}
+
+{% block content %}
+{% include "tablemaster.html"%}
+
+<h1>Student Information  Table</h1>
+
+<table>
+  <tr>
+    <th>First Name</th>
+    <th>Last Name</th>
+    <th>Department</th>
+    <th>District</th>
+    
+  </tr>
+  {% for student in students%}
+  <tr>
+    <td>{{student.firstname}}</td>
+    <td>{{student.lastname}}</td>
+    <td>{{student.dept}}</td>
+    <td>{{student.district}}</td>
+    
+  </tr>
+  {%  endfor %}
+</table>
+<h1>Teacher Information  Table</h1>
+
+<table>
+  <tr>
+    <th> Name</th>
+    <th>Department</th>
+    <th>Age </th>
+    <th>Designation</th>
+    
+  </tr>
+  {% for teacher in teachers%}
+  <tr>
+    <td>{{teacher.name}}</td>
+    <td>{{teacher.dept}}</td>
+    <td>{{teacher.age}}</td>
+    <td>{{teacher.designation}}</td>
+  </tr>
+  {%  endfor %}
+</table>
+<h1>Management Information  Table</h1>
+
+<table>
+  <tr>
+    <th> Name</th>
+    <th>Role</th>
+    <th>Salary </th>
+   
+    
+  </tr>
+  {% for management in managements%}
+  <tr>
+    <td>{{management.name}}</td>
+    <td>{{management.role}}</td>
+    <td>{{management.salary}}</td>
+    
+  </tr>
+  {%  endfor %}
+</table>
+{%endblock content%}

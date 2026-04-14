@@ -1,5 +1,5 @@
 Myenv/
+Scripts/
+db.sqlite3
 *.pyc
 __pycache__/
-db.sqlite3
-.env
